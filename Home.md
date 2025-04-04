@@ -6,3 +6,4 @@ Welcome to the ai-co-scientist wiki!
 
 
 [[sample output:top GAIA benchmark]]
+* [[sample output: AI entrepreneur]]
