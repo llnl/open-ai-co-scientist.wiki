@@ -3,3 +3,6 @@ Welcome to the ai-co-scientist wiki!
 
 
 [[code:diagram v1]]
+
+
+[[sample output:top GAIA benchmark]]
