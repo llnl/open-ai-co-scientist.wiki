@@ -1,6 +1,10 @@
 Welcome to the ai-co-scientist wiki!
 * Goal: an fully automated proposal writing assistant
 
+
+https://liaoch-open-ai-co-scientist.hf.space/
+
+
 Sample research goals
 * build an autonomous AI entrepreneur that can identify and evolve a brilliant business idea and build a unicorn company using shortest time and minimal resources. 
 * design a great metric to facilitate documentation generation from source codes , using large language models
